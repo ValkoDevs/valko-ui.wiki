@@ -45,4 +45,4 @@ don't capitalize the first letter
 no dot (.) at the end
 
 ### Version
-New version number if the commit includes a version change
+Optional, new version number if the commit includes a version change
