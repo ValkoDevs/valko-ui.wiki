@@ -1,5 +1,6 @@
 ## Branch naming convention
 The branch names should follow the following format:
+
 `prefix/issue`
 
 ### Prefix:
@@ -19,7 +20,7 @@ Used to link the related issue that the commit is based on. I.e: VUI-1
 * Letters should be uppercase
 
 ## Commit Message convention
-Commit messages should be in lower case and follow the following format:
+Commit messages should be in lowercase and follow the following format:
 
 `prefix(scope): message [version]`
 
