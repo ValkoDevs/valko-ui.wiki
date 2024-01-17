@@ -6,4 +6,7 @@ The list of packages or libraries in this tech stack:
 - [Vue3](https://vuejs.org/) as the main framework for the library
 - [TailwindCSS](https://tailwindcss.com/) as the style solution for the components
 - [Tailwind-Variants](https://www.tailwind-variants.org/) to manage variants in the components
-- [Jest](https://jestjs.io/) for testing
+- [HeadlessUI](https://headlessui.com/)
+- [Tabler-Icons](https://tabler.io/icons)
+- [Vitest](https://vitest.dev/) as the testing framework
+- [Vue-Test-Utils](https://test-utils.vuejs.org/) helper library for testing
