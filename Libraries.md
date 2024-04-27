@@ -1,5 +1,5 @@
 The list of packages or libraries in this tech stack:
-- [Lerna](https://lerna.js.org/) to manage a monorepo setup
+- [Turbo](https://turbo.build/) to manage a monorepo setup
 - [Yarn](https://yarnpkg.com/) to manage node packages
 - [Vite](https://vitejs.dev/) for dev mode and build solutions
 - [TypeScript](https://www.typescriptlang.org/) as the main programming language
@@ -9,4 +9,5 @@ The list of packages or libraries in this tech stack:
 - [HeadlessUI](https://headlessui.com/) to use headless components
 - [Tabler-Icons](https://tabler.io/icons) for the library icons
 - [Vitest](https://vitest.dev/) as the testing framework
-- [Vue-Test-Utils](https://test-utils.vuejs.org/) helper library for testing
+- [Vue-Test-Utils](https://test-utils.vuejs.org/) as the helper library for testing
+- [Toastify-js](https://apvarun.github.io/toastify-js/) to implement notifications
