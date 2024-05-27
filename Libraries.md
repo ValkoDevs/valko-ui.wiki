@@ -1,6 +1,6 @@
 The list of packages or libraries in this tech stack:
 - [Turbo](https://turbo.build/) to manage a monorepo setup
-- [Yarn](https://yarnpkg.com/) to manage node packages
+- [NPM](https://www.npmjs.com/) to manage node packages
 - [Vite](https://vitejs.dev/) for dev mode and build solutions
 - [TypeScript](https://www.typescriptlang.org/) as the main programming language
 - [Vue3](https://vuejs.org/) as the main framework for the library
